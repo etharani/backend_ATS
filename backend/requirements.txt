@@ -1,0 +1,9 @@
+Django>=4.2
+djangorestframework
+PyPDF2
+django-cors-headers
+gunicorn  
+whitenoise
+django-storages 
+psycopg2-binary
+python-dotenv
